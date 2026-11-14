@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/keycloak">
+    <img src="https://astrona.io/courses/keycloak/domains/ATS093.svg" alt="ATS093: Production Operations, Security & Kubernetes, part of the Keycloak course on Astrona" width="100%">
+  </a>
+</p>
+
 # ATS093 — Production Operations, Security & Kubernetes (Keycloak)
 
 Course material for the **Production Operations, Security & Kubernetes**
